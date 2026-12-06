@@ -1,0 +1,254 @@
+{
+  "fonts": [
+    {
+      "id": "noto-serif-sc",
+      "name": "Noto Serif SC",
+      "type": "宋 / sòng",
+      "license": "SIL OFL 1.1",
+      "commercial_use": true,
+      "web_embedding": true,
+      "subsetting": "Allowed under OFL; retain notices and handle Reserved Font Names",
+      "official_download": "https://fonts.google.com/specimen/Noto+Serif+SC",
+      "weights": [
+        200,
+        900
+      ],
+      "weight_kind": "variable range",
+      "file_size_bytes": 25125512,
+      "coverage_count": null,
+      "mood": "Editorial, defined serifs",
+      "source": "https://api.github.com/repos/google/fonts/contents/ofl/notoserifsc",
+      "verified": true,
+      "coverage_note": "Variable SC font. Coverage total not published for the pinned Google Fonts binary in inspected metadata.",
+      "coverage_verified": false
+    },
+    {
+      "id": "noto-sans-sc",
+      "name": "Noto Sans SC",
+      "type": "黑 / hēi",
+      "license": "SIL OFL 1.1",
+      "commercial_use": true,
+      "web_embedding": true,
+      "subsetting": "Allowed under OFL; retain notices and handle Reserved Font Names",
+      "official_download": "https://fonts.google.com/specimen/Noto+Sans+SC",
+      "weights": [
+        100,
+        900
+      ],
+      "weight_kind": "variable range",
+      "file_size_bytes": 17772300,
+      "coverage_count": null,
+      "mood": "Neutral and legible at UI sizes",
+      "source": "https://api.github.com/repos/google/fonts/contents/ofl/notosanssc",
+      "verified": true,
+      "coverage_note": "Variable SC font. Coverage total not published for the pinned Google Fonts binary in inspected metadata.",
+      "coverage_verified": false
+    },
+    {
+      "id": "lxgw-wenkai",
+      "name": "LXGW WenKai",
+      "type": "楷 / kǎi; 手写 / shǒu xiě",
+      "license": "SIL OFL 1.1",
+      "commercial_use": true,
+      "web_embedding": true,
+      "subsetting": "Allowed under OFL; retain notices and handle Reserved Font Names",
+      "official_download": "https://github.com/lxgw/LxgwWenKai/releases/tag/v1.530",
+      "weights": [
+        300,
+        400,
+        500
+      ],
+      "weight_kind": "listed styles",
+      "file_size_bytes": 25928940,
+      "coverage_count": 27584,
+      "mood": "Bookish and approachable; regular TTF size",
+      "source": "https://github.com/lxgw/LxgwWenKai",
+      "verified": true,
+      "coverage_note": "27,584 is the sum of the documented CJK Base block (20,992) and Extension A (6,592). It is a documented minimum and excludes extra blocks and non-Han characters.",
+      "file_variants": [
+        {
+          "weight": "Light",
+          "bytes": 28625516
+        },
+        {
+          "weight": "Regular",
+          "bytes": 25928940
+        },
+        {
+          "weight": "Medium",
+          "bytes": 25800076
+        }
+      ],
+      "coverage_verified": true
+    },
+    {
+      "id": "zhuque-fangsong",
+      "name": "Zhuque Fangsong",
+      "type": "仿宋 / fǎng sòng",
+      "license": "SIL OFL 1.1",
+      "commercial_use": true,
+      "web_embedding": true,
+      "subsetting": "Allowed under OFL; retain notices and handle Reserved Font Names",
+      "official_download": "https://github.com/TrionesType/zhuque/releases/tag/v0.212",
+      "weights": [
+        400
+      ],
+      "weight_kind": "listed styles",
+      "file_size_bytes": 5743932,
+      "coverage_count": null,
+      "mood": "Airy book face; size refers to release zip",
+      "source": "https://github.com/TrionesType/zhuque",
+      "verified": true,
+      "coverage_note": "Technical preview. Refer to release notes for its current glyph inventory.",
+      "coverage_verified": false
+    },
+    {
+      "id": "lxgw-seal",
+      "name": "LXGW Seal",
+      "type": "篆 / zhuàn",
+      "license": "SIL OFL 1.1",
+      "commercial_use": true,
+      "web_embedding": true,
+      "subsetting": "Allowed under OFL; retain notices and handle Reserved Font Names",
+      "official_download": "https://github.com/lxgw/LxgwSeal/releases/tag/v0.001-alpha.10.8",
+      "weights": [
+        400
+      ],
+      "weight_kind": "listed styles",
+      "file_size_bytes": 227780,
+      "coverage_count": null,
+      "mood": "Small-seal display; limited coverage and modern Unicode mapping",
+      "source": "https://github.com/lxgw/LxgwSeal",
+      "verified": true,
+      "coverage_note": "Maintainer describes a selection of hundreds of seal characters; pinned alpha count not established.",
+      "coverage_verified": false
+    },
+    {
+      "id": "ma-shan-zheng",
+      "name": "Ma Shan Zheng",
+      "type": "楷 / kǎi",
+      "license": "SIL OFL 1.1",
+      "commercial_use": true,
+      "web_embedding": true,
+      "subsetting": "Allowed under OFL; retain notices and handle Reserved Font Names",
+      "official_download": "https://fonts.google.com/specimen/Ma+Shan+Zheng",
+      "weights": [
+        400
+      ],
+      "weight_kind": "listed styles",
+      "file_size_bytes": 5857936,
+      "coverage_count": null,
+      "mood": "Weighty brushed headline",
+      "source": "https://api.github.com/repos/google/fonts/contents/ofl/mashanzheng",
+      "verified": true,
+      "coverage_note": "Publisher package includes subset metadata; exact covered codepoint count was not published in the inspected record.",
+      "coverage_verified": false
+    },
+    {
+      "id": "zhi-mang-xing",
+      "name": "Zhi Mang Xing",
+      "type": "行 / xíng",
+      "license": "SIL OFL 1.1",
+      "commercial_use": true,
+      "web_embedding": true,
+      "subsetting": "Allowed under OFL; retain notices and handle Reserved Font Names",
+      "official_download": "https://fonts.google.com/specimen/Zhi+Mang+Xing",
+      "weights": [
+        400
+      ],
+      "weight_kind": "listed styles",
+      "file_size_bytes": 4063532,
+      "coverage_count": null,
+      "mood": "Loose running script",
+      "source": "https://api.github.com/repos/google/fonts/contents/ofl/zhimangxing",
+      "verified": true,
+      "coverage_note": "Publisher package includes subset metadata; exact covered codepoint count was not published in the inspected record.",
+      "coverage_verified": false
+    },
+    {
+      "id": "liu-jian-mao-cao",
+      "name": "Liu Jian Mao Cao",
+      "type": "草 / cǎo; 手写 / shǒu xiě",
+      "license": "SIL OFL 1.1",
+      "commercial_use": true,
+      "web_embedding": true,
+      "subsetting": "Allowed under OFL; retain notices and handle Reserved Font Names",
+      "official_download": "https://fonts.google.com/specimen/Liu+Jian+Mao+Cao",
+      "weights": [
+        400
+      ],
+      "weight_kind": "listed styles",
+      "file_size_bytes": 4951804,
+      "coverage_count": null,
+      "mood": "Joined expressive strokes",
+      "source": "https://api.github.com/repos/google/fonts/contents/ofl/liujianmaocao",
+      "verified": true,
+      "coverage_note": "Publisher package includes subset metadata; exact covered codepoint count was not published in the inspected record.",
+      "coverage_verified": false
+    },
+    {
+      "id": "qiji",
+      "name": "Qiji",
+      "type": "刻本 / kè běn",
+      "license": "SIL OFL 1.1",
+      "commercial_use": true,
+      "web_embedding": true,
+      "subsetting": "Allowed under OFL; retain notices and handle Reserved Font Names",
+      "official_download": "https://github.com/LingDong-/qiji-font/releases/tag/0.0.4",
+      "weights": [
+        400
+      ],
+      "weight_kind": "listed styles",
+      "file_size_bytes": 5070552,
+      "coverage_count": 5916,
+      "mood": "Ming cut-type revival; base WOFF2, not combo",
+      "source": "https://github.com/LingDong-/qiji-font",
+      "verified": true,
+      "coverage_note": "5,916 covered characters and 4,569 unique glyphs in the project’s base-font table. Simplified forms and variants can map to shared glyphs.",
+      "file_variants": [
+        {
+          "format": "TTF",
+          "bytes": 11038112
+        },
+        {
+          "format": "WOFF2",
+          "bytes": 5070552
+        }
+      ],
+      "coverage_verified": true
+    },
+    {
+      "id": "unyetgul",
+      "name": "UnYetgul",
+      "type": "隶 / lì",
+      "license": "GPL-2 per Debian",
+      "commercial_use": true,
+      "web_embedding": "Conditional on GPL distribution obligations",
+      "subsetting": "Conditional on GPL distribution obligations",
+      "official_download": "https://packages.debian.org/sid/fonts-unfonts-extra",
+      "weights": [
+        400
+      ],
+      "weight_kind": "listed styles",
+      "file_size_bytes": null,
+      "coverage_count": null,
+      "mood": "Korean clerical-style comparator; verify Chinese glyph coverage and GPL distribution duties",
+      "source": "https://packages.debian.org/sid/fonts-unfonts-extra",
+      "verified": false,
+      "coverage_note": "Debian’s Korean extra font package. Chinese repertoire and exact per-file size remain unverified; do not use as an SC production fallback.",
+      "coverage_verified": false
+    }
+  ],
+  "commercial": [
+    {
+      "name": "FounderType",
+      "license": "Product-specific commercial terms",
+      "source": "https://www.foundertype.com/"
+    },
+    {
+      "name": "Hanyi",
+      "license": "Product-specific commercial terms",
+      "source": "https://www.hanyi.com.cn/"
+    }
+  ]
+}

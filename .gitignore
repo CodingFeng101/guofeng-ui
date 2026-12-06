@@ -1,0 +1,17 @@
+# local / generated
+.claude/
+codex-prompt.md
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# framework test projects: keep sources and report, not dependencies/builds
+tests-codex/**/node_modules/
+tests-codex/**/.next/
+tests-codex/**/dist/
+scripts/promo/out/
+# promo film: full-quality master, licensed music (not redistributable on its own), regenerable textures
+docs/promo/guofeng-ui-film.mp4
+scripts/promo/film/music/
+scripts/promo/film/tex/

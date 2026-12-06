@@ -1,0 +1,27 @@
+NOTICE
+
+This project is an independent work. It is not affiliated with, endorsed by,
+or sponsored by Anthropic. "Claude" is a trademark of Anthropic, PBC; it is
+used here only to describe the visual style that inspired this project.
+
+Third-party material
+--------------------
+
+open-claude-ui — https://github.com/Caho1/open-claude-ui
+  Copyright (c) 2026 Caho1. MIT License.
+  The app layer (assets/css/claude-app.css, assets/js/claude-app.js) adapts
+  design values documented by open-claude-ui — spring curves, status and
+  loading animations, scroll-fade masks, component measurements — which that
+  project derived by analysing the Claude desktop application. The values were
+  re-implemented as plain CSS reading this project's own tokens.
+
+Fonts (loaded from CDNs, not redistributed): Noto Serif SC, Ma Shan Zheng,
+Zhi Mang Xing, LXGW WenKai — all SIL Open Font License 1.1.
+
+Promo film music (the README video): "Guqin Melody" by
+LunarBoomMusic, via Pixabay, used under the Pixabay Content License. The track
+itself is not included in this repository.
+
+Classical Chinese texts quoted in templates and examples are in the public
+domain. Traditional colour values are modern design values, not measurements
+of historical objects (see references/palette.md and research/GAPS.md).

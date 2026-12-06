@@ -1,0 +1,862 @@
+[
+  {
+    "id": "wuse",
+    "name_zh": "五色",
+    "pinyin": "wǔ sè",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Canonical colors",
+        "url": "https://www.dpm.org.cn/lemmas/242381.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Color and gloss of Qing official glazed tiles",
+        "url": "https://www.dpm.org.cn/research_talk/251904.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "mixed",
+    "associated": [
+      "color-wuse"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected."
+  },
+  {
+    "id": "tianqing",
+    "name_zh": "天青",
+    "pinyin": "tiān qīng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Ru ware sky-blue glazed dish",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226819.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Chinese Traditional Colors: Color Aesthetics of the Palace Museum",
+        "url": "https://detail.youzan.com/show/goods?alias=2757vuw4iujnz&from_source=gbox_seo",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "blue",
+    "associated": [
+      "color-tianqing"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "No authenticated object measurement or inspected Guo–Li entry for a sky-blue hex."
+  },
+  {
+    "id": "yuebai",
+    "name_zh": "月白",
+    "pinyin": "yuè bái",
+    "hex": "#EEF7F2",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#EEF7F2",
+        "note": "Selected exact-name swatch from structured publisher data; contemporary sRGB only."
+      },
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#D6ECF0",
+        "note": "Alternative digital publication."
+      },
+      {
+        "source": "Chinese traditional color palette",
+        "url": "https://colors.app.stdrc.cc/",
+        "hex": "#EEF7F2",
+        "note": "Matching displayed swatch; independence from source dataset unverified."
+      },
+      {
+        "source": "Ru ware sky-blue glazed dish",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226819.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Colors of Qing imperial robes",
+        "url": "https://www.dpm.org.cn/Uploads/File/2023/06/20/u649119b92ba90.pdf#page=14",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "white",
+    "associated": [
+      "color-yuebai"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only.",
+    "historical_verification": "The historical textile and glaze do not have a verified common sRGB value."
+  },
+  {
+    "id": "fenqing",
+    "name_zh": "粉青",
+    "pinyin": "fěn qīng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Ru ware sky-blue glazed dish",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226819.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "green",
+    "associated": [
+      "color-fenqing"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Artifact-specific sRGB unverified."
+  },
+  {
+    "id": "meiziqing",
+    "name_zh": "梅子青",
+    "pinyin": "méi zǐ qīng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Ru ware sky-blue glazed dish",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226819.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "green",
+    "associated": [
+      "color-meiziqing"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Artifact-specific sRGB unverified."
+  },
+  {
+    "id": "mise",
+    "name_zh": "秘色",
+    "pinyin": "mì sè",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Yue ware secret-color octagonal bottle",
+        "url": "https://www.dpm.org.cn/collection/ceramic/227521.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "green",
+    "associated": [
+      "color-mise"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Artifact-specific sRGB unverified."
+  },
+  {
+    "id": "qinghua-blue",
+    "name_zh": "青花钴蓝",
+    "pinyin": "qīng huā gǔ lán",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Blue-and-white and underglaze red",
+        "url": "https://www.dpm.org.cn/lemmas/239407.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Defining Yongle: Imperial Art in Early Fifteenth-Century China",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Defining_Yongle_Imperial_Art_in_Early_Fifteenth_Century_China.pdf",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "blue",
+    "associated": [
+      "color-qinghua-blue"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "No verified universal cobalt sRGB token."
+  },
+  {
+    "id": "under-red",
+    "name_zh": "釉里红",
+    "pinyin": "yòu lǐ hóng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Blue-and-white and underglaze red",
+        "url": "https://www.dpm.org.cn/lemmas/239407.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "red",
+    "associated": [
+      "color-under-red"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Artifact-specific sRGB unverified."
+  },
+  {
+    "id": "jilan",
+    "name_zh": "霁蓝",
+    "pinyin": "jì lán",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Archival study of Qing porcelain orders",
+        "url": "https://www.dpm.org.cn/Uploads/File/2019/11/29/u5de0895381d80.pdf#page=5",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "blue",
+    "associated": [
+      "color-jilan"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Precise 霁蓝 (jì lán) versus 祭蓝 (jì lán) naming and sRGB require an object-specific record."
+  },
+  {
+    "id": "jihong",
+    "name_zh": "祭红",
+    "pinyin": "jì hóng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Archival study of Qing porcelain orders",
+        "url": "https://www.dpm.org.cn/Uploads/File/2019/11/29/u5de0895381d80.pdf#page=5",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "red",
+    "associated": [
+      "color-jihong"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Universal sRGB and naming across reigns unverified."
+  },
+  {
+    "id": "chayemo",
+    "name_zh": "茶叶末",
+    "pinyin": "chá yè mò",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Archival study of Qing porcelain orders",
+        "url": "https://www.dpm.org.cn/Uploads/File/2019/11/29/u5de0895381d80.pdf#page=5",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "olive",
+    "associated": [
+      "color-chayemo"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Artifact-specific sRGB and glaze recipe unverified."
+  },
+  {
+    "id": "kongquelv",
+    "name_zh": "孔雀绿",
+    "pinyin": "kǒng què lǜ",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Dehua white porcelain",
+        "url": "https://www.dpm.org.cn/lemmas/242282.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Peacock-green glazed bowl",
+        "url": "https://www.dpm.org.cn/collection/ceramic/227416.html",
+        "hex": null,
+        "note": "Direct conservation or collection reference; no calibrated sRGB value asserted."
+      }
+    ],
+    "family": "green",
+    "associated": [
+      "color-kongquelv"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "No calibrated sRGB measurement or firing specification established for this object."
+  },
+  {
+    "id": "xiangyabai",
+    "name_zh": "象牙白",
+    "pinyin": "xiàng yá bái",
+    "hex": "#FFFEF8",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#FFFEF8",
+        "note": "Selected exact-name swatch from structured publisher data; contemporary sRGB only."
+      },
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#FFFBF0",
+        "note": "Alternative digital publication."
+      },
+      {
+        "source": "Dehua white porcelain",
+        "url": "https://www.dpm.org.cn/lemmas/242282.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "white",
+    "associated": [
+      "color-xiangyabai"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only."
+  },
+  {
+    "id": "red-wall",
+    "name_zh": "宫墙红",
+    "pinyin": "gōng qiáng hóng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Color and gloss of Qing official glazed tiles",
+        "url": "https://www.dpm.org.cn/research_talk/251904.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "red",
+    "associated": [
+      "color-red-wall"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Exact wall paint and sRGB unverified for any given surface."
+  },
+  {
+    "id": "glazed-yellow",
+    "name_zh": "琉璃黄",
+    "pinyin": "liú lí huáng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Color and gloss of Qing official glazed tiles",
+        "url": "https://www.dpm.org.cn/research_talk/251904.html",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "yellow",
+    "associated": [
+      "color-glazed-yellow"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "No measured sRGB conversion established here."
+  },
+  {
+    "id": "minghuang",
+    "name_zh": "明黄",
+    "pinyin": "míng huáng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Colors of Qing imperial robes",
+        "url": "https://www.dpm.org.cn/Uploads/File/2023/06/20/u649119b92ba90.pdf#page=14",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Qing imperial textile dye records",
+        "url": "https://www.dpm.org.cn/Uploads/File/2023/05/19/u6466df43d78f4.pdf#page=4",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "yellow",
+    "associated": [
+      "color-minghuang"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Exact sRGB and complete rank-by-reign table unverified."
+  },
+  {
+    "id": "shiqing",
+    "name_zh": "石青",
+    "pinyin": "shí qīng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#7BCFA6",
+        "note": "Unselected and discordant with azurite context."
+      },
+      {
+        "source": "Li Zuixiong and mural conservation",
+        "url": "https://www.dha.ac.cn/info/1019/7484.htm",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Pigments and analysis technology of Mogao murals",
+        "url": "https://skytyz.dha.ac.cn/EN/Y2022/V1/I1/47",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Optical properties of azurite in heritage architectural coatings",
+        "url": "https://www.dpm.org.cn/journal/255394.html?_list=1",
+        "hex": null,
+        "note": "Direct conservation or collection reference; no calibrated sRGB value asserted."
+      }
+    ],
+    "family": "blue",
+    "associated": [
+      "color-shiqing"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "The same-name Jiuku swatch conflicts with the documented azurite color family. No historic sRGB conversion verified."
+  },
+  {
+    "id": "shilv",
+    "name_zh": "石绿",
+    "pinyin": "shí lǜ",
+    "hex": "#57C3C2",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#57C3C2",
+        "note": "Selected exact-name swatch from structured publisher data; contemporary sRGB only."
+      },
+      {
+        "source": "Li Zuixiong and mural conservation",
+        "url": "https://www.dha.ac.cn/info/1019/7484.htm",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "green",
+    "associated": [
+      "color-shilv"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only.",
+    "historical_verification": "Connection between the digital value and measured mural samples unverified."
+  },
+  {
+    "id": "tuhong",
+    "name_zh": "土红",
+    "pinyin": "tǔ hóng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Lead pigment techniques and discoloration in Dunhuang murals",
+        "url": "https://skytyz.dha.ac.cn/CN/10.20182/j.cnki.ISSN2097-1370.202602001",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "red",
+    "associated": [
+      "color-tuhong"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Cave-specific sRGB and original pigment ratios unverified."
+  },
+  {
+    "id": "zheshi",
+    "name_zh": "赭石",
+    "pinyin": "zhě shí",
+    "hex": "#862617",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#862617",
+        "note": "Selected exact-name swatch from structured publisher data; contemporary sRGB only."
+      },
+      {
+        "source": "Pigments and analysis technology of Mogao murals",
+        "url": "https://skytyz.dha.ac.cn/EN/Y2022/V1/I1/47",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "brown",
+    "associated": [
+      "color-zheshi"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only.",
+    "historical_verification": "A measured historical ochre surface has not been matched to the digital palette entry."
+  },
+  {
+    "id": "zhusha",
+    "name_zh": "朱砂",
+    "pinyin": "zhū shā",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Li Zuixiong and mural conservation",
+        "url": "https://www.dha.ac.cn/info/1019/7484.htm",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Lead pigment techniques and discoloration in Dunhuang murals",
+        "url": "https://skytyz.dha.ac.cn/CN/10.20182/j.cnki.ISSN2097-1370.202602001",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "red",
+    "associated": [
+      "color-zhusha"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Historic sRGB unverified."
+  },
+  {
+    "id": "indigo",
+    "name_zh": "靛蓝",
+    "pinyin": "diàn lán",
+    "hex": "#065279",
+    "sources": [
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#065279",
+        "note": "Selected published contemporary sRGB value."
+      },
+      {
+        "source": "Qing imperial textile dye records",
+        "url": "https://www.dpm.org.cn/Uploads/File/2023/05/19/u6466df43d78f4.pdf#page=4",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "blue",
+    "associated": [
+      "color-indigo"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only.",
+    "historical_verification": "Historical indigo fabrics do not have a verified common sRGB value."
+  },
+  {
+    "id": "madder",
+    "name_zh": "茜草红",
+    "pinyin": "qiàn cǎo hóng",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Qing imperial textile dye records",
+        "url": "https://www.dpm.org.cn/Uploads/File/2023/05/19/u6466df43d78f4.pdf#page=4",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "red",
+    "associated": [
+      "color-madder"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Primary source and exact hex unverified."
+  },
+  {
+    "id": "gardenia",
+    "name_zh": "栀子黄",
+    "pinyin": "zhī zǐ huáng",
+    "hex": "#EBB10D",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#EBB10D",
+        "note": "Selected exact-name swatch from structured publisher data; contemporary sRGB only."
+      },
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#FAC03D",
+        "note": "Related name 栀子 (zhī zǐ)."
+      },
+      {
+        "source": "Qing imperial textile dye records",
+        "url": "https://www.dpm.org.cn/Uploads/File/2023/05/19/u6466df43d78f4.pdf#page=4",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "yellow",
+    "associated": [
+      "color-gardenia"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only.",
+    "historical_verification": "The digital color has not been matched to a specific historical gardenia dye bath or measured textile."
+  },
+  {
+    "id": "sappan",
+    "name_zh": "苏木",
+    "pinyin": "sū mù",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Qing imperial textile dye records",
+        "url": "https://www.dpm.org.cn/Uploads/File/2023/05/19/u6466df43d78f4.pdf#page=4",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      }
+    ],
+    "family": "red",
+    "associated": [
+      "color-sappan"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Dye bath, mordant and specimen-specific sRGB unverified."
+  },
+  {
+    "id": "fish-belly-white",
+    "name_zh": "鱼肚白",
+    "pinyin": "yú dù bái",
+    "hex": "#F7F4ED",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#F7F4ED",
+        "note": "Selected exact-name swatch from structured publisher data; contemporary sRGB only."
+      },
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#FCEFE8",
+        "note": "Alternative digital publication."
+      },
+      {
+        "source": "Chinese traditional color palette",
+        "url": "https://colors.app.stdrc.cc/",
+        "hex": "#F7F4ED",
+        "note": "Matching displayed swatch; independence from source dataset unverified."
+      }
+    ],
+    "family": "white",
+    "associated": [
+      "color-fish-belly-white"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only."
+  },
+  {
+    "id": "milk-white",
+    "name_zh": "乳白",
+    "pinyin": "rǔ bái",
+    "hex": "#F9F4DC",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#F9F4DC",
+        "note": "Selected exact-name swatch from structured publisher data; contemporary sRGB only."
+      }
+    ],
+    "family": "white",
+    "associated": [
+      "color-milk-white"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only."
+  },
+  {
+    "id": "haiqing",
+    "name_zh": "海青",
+    "pinyin": "hǎi qīng",
+    "hex": "#22A2C3",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#22A2C3",
+        "note": "Selected exact-name swatch from structured publisher data; contemporary sRGB only."
+      },
+      {
+        "source": "Chinese traditional color palette",
+        "url": "https://colors.app.stdrc.cc/",
+        "hex": "#22A2C3",
+        "note": "Matching displayed swatch; independence from source dataset unverified."
+      }
+    ],
+    "family": "blue",
+    "associated": [
+      "color-haiqing"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only."
+  },
+  {
+    "id": "zhuhong",
+    "name_zh": "朱红",
+    "pinyin": "zhū hóng",
+    "hex": "#ED5126",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#ED5126",
+        "note": "Selected exact-name swatch from structured publisher data; contemporary sRGB only."
+      },
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#FF4C00",
+        "note": "Alternative digital publication."
+      }
+    ],
+    "family": "red",
+    "associated": [
+      "color-zhuhong"
+    ],
+    "verified": true,
+    "note": "Verified as the named contemporary swatch only."
+  },
+  {
+    "id": "yongle-mural",
+    "name_zh": "永乐宫壁画色",
+    "pinyin": "yǒng lè gōng bì huà sè",
+    "hex": null,
+    "sources": [
+      {
+        "source": "Pigments and analysis technology of Mogao murals",
+        "url": "https://skytyz.dha.ac.cn/EN/Y2022/V1/I1/47",
+        "hex": null,
+        "note": "Historical context or material reference; no linked sRGB measurement."
+      },
+      {
+        "source": "Color losses and discoloration of Yongle Palace murals",
+        "url": "https://www.sxrcylg.cn/index.php?a=index&aid=225&c=View&m=home",
+        "hex": null,
+        "note": "Direct conservation or collection reference; no calibrated sRGB value asserted."
+      }
+    ],
+    "family": "mixed",
+    "associated": [
+      "color-yongle-mural"
+    ],
+    "verified": false,
+    "note": "No defensible exact swatch selected.",
+    "historical_verification": "Calibrated panel-specific sRGB values and original pigment reconstruction remain unverified."
+  },
+  {
+    "id": "dailan",
+    "name_zh": "黛蓝",
+    "pinyin": "dài lán",
+    "hex": "#425066",
+    "sources": [
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#425066",
+        "note": "Published contemporary sRGB swatch; historical measurement is outside this record."
+      }
+    ],
+    "family": "blue",
+    "associated": [
+      "color-dailan"
+    ],
+    "verified": true,
+    "note": "Verified as a named contemporary palette entry."
+  },
+  {
+    "id": "qihei",
+    "name_zh": "漆黑",
+    "pinyin": "qī hēi",
+    "hex": "#161823",
+    "sources": [
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#161823",
+        "note": "Published contemporary sRGB swatch; historical measurement is outside this record."
+      }
+    ],
+    "family": "black",
+    "associated": [
+      "color-qihei"
+    ],
+    "verified": true,
+    "note": "Verified as a named contemporary palette entry."
+  },
+  {
+    "id": "yanzhi",
+    "name_zh": "胭脂",
+    "pinyin": "yān zhī",
+    "hex": "#9D2933",
+    "sources": [
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#9D2933",
+        "note": "Published contemporary sRGB swatch; historical measurement is outside this record."
+      }
+    ],
+    "family": "red",
+    "associated": [
+      "color-yanzhi"
+    ],
+    "verified": true,
+    "note": "Verified as a named contemporary palette entry."
+  },
+  {
+    "id": "ouhe",
+    "name_zh": "藕荷",
+    "pinyin": "ǒu hé",
+    "hex": "#EDC3AE",
+    "sources": [
+      {
+        "source": "Chinese Color digital palette data",
+        "url": "https://zhongguose.com/colors.json",
+        "hex": "#EDC3AE",
+        "note": "Published contemporary sRGB swatch; historical measurement is outside this record."
+      },
+      {
+        "source": "Chinese traditional color swatches",
+        "url": "https://www.jiuku.com/zh/chuantongse/",
+        "hex": "#E4C6D0",
+        "note": "Published under related form 藕荷色 (ǒu hé sè); exact-name structured data selected."
+      }
+    ],
+    "family": "pink",
+    "associated": [
+      "color-ouhe"
+    ],
+    "verified": true,
+    "note": "Verified as a named contemporary palette entry."
+  }
+]

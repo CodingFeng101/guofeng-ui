@@ -1,0 +1,17 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Templates are built and the class index is current
+        run: |
+          python scripts/build_templates.py
+          python scripts/classes.py
+          git diff --exit-code -- assets/templates assets/showcase.html references/classes.md || (echo "::error::Run python scripts/build_templates.py and python scripts/classes.py, then commit." && exit 1)
+      - name: Tokens, classes, themes
+        run: python scripts/check.py

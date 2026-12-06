@@ -1,0 +1,249 @@
+<!doctype html>
+<!-- guofeng-ui promo film. Every pixel is a pure function of time: await window.render(t).
+     Rendered frame by frame by render.mjs. Scenes: 序 ① ② ③ ③b ④ ⑤ ⑥ ⑦ ⑧ 结. -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;700&family=Ma+Shan+Zheng&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+<style>
+  :root { --ink: #14110e; --ink-2: #1f1a16; --paper: #f1e9d8; --ivory: #efe6d2; --seal: #c23a2b; --wood: #5b3b25;
+          --serif: "Noto Serif SC", "Songti SC", serif; --brush: "Ma Shan Zheng", "Noto Serif SC", serif; --kai: "LXGW WenKai", "Noto Serif SC", serif;
+          --mono: ui-monospace, "Cascadia Mono", Consolas, monospace; }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  .scene { position: absolute; inset: 0; overflow: hidden; display: none; }
+  .dark { background: radial-gradient(120% 95% at 50% 42%, #221c17 0%, #0f0c0a 72%); color: var(--ivory); }
+  .light { background: var(--paper); color: var(--ink-2); }
+  .abs { position: absolute; }
+  img { display: block; }
+  /* captions */
+  .hl { position: absolute; left: 0; right: 0; top: 56px; text-align: center; margin: 0; font: 400 60px/1.25 var(--serif); letter-spacing: .06em; }
+  .hl b { font-weight: 400; color: #d9563f; }
+  .light .hl b { color: var(--seal); }
+  .bot { position: absolute; left: 0; right: 0; bottom: 44px; text-align: center; }
+  .sub { margin: 0; font: 300 27px/1.4 var(--serif); letter-spacing: .14em; opacity: .78; }
+  .en { margin: 10px 0 0; font: 400 16px/1.4 Georgia, serif; letter-spacing: .26em; text-transform: uppercase; opacity: .45; }
+  .c { display: inline-block; white-space: pre; }
+  /* frames */
+  .frame { position: absolute; left: 384px; top: 210px; width: 1152px; height: 720px; overflow: hidden; border-radius: 14px;
+           box-shadow: 0 40px 100px rgb(0 0 0 / .45), 0 0 0 1px rgb(255 255 255 / .06); background: #f3ecdd; }
+  .frame img, .fill { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+  .light .frame { box-shadow: 0 30px 80px rgb(60 40 20 / .28), 0 0 0 1px rgb(60 40 20 / .1); }
+  .label-brush { font: 400 64px/1 var(--brush); color: var(--ivory); }
+  .seal-sq { display: grid; place-items: center; background: var(--seal); color: #f6ead6; border-radius: 6%; font-family: var(--brush);
+             box-shadow: inset 0 0 0 3px rgb(246 234 214 / .35); writing-mode: vertical-rl; line-height: 1; }
+  /* overlay layers */
+  #ov { position: absolute; inset: 0; pointer-events: none; z-index: 50; }
+  #fx { position: absolute; inset: 0; z-index: 49; pointer-events: none; }
+  #grain { position: absolute; inset: 0; z-index: 60; pointer-events: none; }
+  .door { position: absolute; top: 0; width: 960px; height: 1080px; display: none;
+          background:
+            repeating-linear-gradient(0deg, transparent 0 86px, rgb(91 59 37 / .85) 86px 92px),
+            repeating-linear-gradient(90deg, transparent 0 86px, rgb(91 59 37 / .85) 86px 92px),
+            linear-gradient(#efe3c8, #e6d6b4);
+          box-shadow: inset 0 0 0 26px var(--wood), inset 0 0 0 30px #3e2717, 0 0 60px rgb(0 0 0 / .5); }
+  .door::after { content: ""; position: absolute; inset: 120px 110px; border: 6px solid var(--wood); background: rgb(239 227 200 / .6); }
+  .rod { position: absolute; display: none; background: linear-gradient(90deg, #3a2414, #8a5a36 45%, #c08a5a 55%, #5b3b25); box-shadow: 0 0 40px rgb(0 0 0 / .55); }
+  .rod.h { background: linear-gradient(180deg, #3a2414, #8a5a36 45%, #c08a5a 55%, #5b3b25); }
+</style>
+</head>
+<body>
+
+<!-- ============ 序 S0: ink drop ============ -->
+<section class="scene light" id="S0">
+  <svg class="abs" width="1920" height="1080" viewBox="0 0 1920 1080" style="left:0;top:0">
+    <defs>
+      <filter id="b1" x="-50%" y="-50%" width="200%" height="200%"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="4" seed="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="70" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="2.5"/></filter>
+      <filter id="b2" x="-50%" y="-50%" width="200%" height="200%"><feTurbulence type="fractalNoise" baseFrequency=".016" numOctaves="4" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="90" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="8"/></filter>
+      <filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feTurbulence type="fractalNoise" baseFrequency=".007" numOctaves="3" seed="11" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="130" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="22"/></filter>
+      <radialGradient id="inkG"><stop offset="0%" stop-color="#0d0b0a"/><stop offset="70%" stop-color="#16120f"/><stop offset="100%" stop-color="#2b241d"/></radialGradient>
+      <radialGradient id="light0" cx="30%" cy="20%" r="60%"><stop offset="0%" stop-color="#fff8e8" stop-opacity=".55"/><stop offset="100%" stop-color="#fff8e8" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect id="s0light" width="1920" height="1080" fill="url(#light0)"/>
+    <g transform="translate(960 520) scale(1.65 1) translate(-960 -520)">
+      <circle id="s0halo" cx="960" cy="520" r="0" fill="#4a4037" opacity=".2" filter="url(#b3)"/>
+      <circle id="s0wash" cx="960" cy="520" r="0" fill="#2a241e" opacity=".55" filter="url(#b2)"/>
+      <circle class="s0lobe" data-dx="-70" data-dy="12" data-k=".82" cx="960" cy="520" r="0" fill="#1d1814" opacity=".8" filter="url(#b2)"/>
+      <circle class="s0lobe" data-dx="80" data-dy="-16" data-k=".78" cx="960" cy="520" r="0" fill="#191511" opacity=".85" filter="url(#b1)"/>
+      <circle id="s0blot" cx="960" cy="520" r="0" fill="url(#inkG)" filter="url(#b1)"/>
+    </g>
+    <path id="s0drop" d="M0,-34 C10,-14 15,-2 15,8 A15,15 0 1 1 -15,8 C-15,-2 -10,-14 0,-34 Z" fill="#14110e"/>
+    <circle id="s0fill" cx="960" cy="520" r="0" fill="#0f0c0a" filter="url(#b1)"/>
+  </svg>
+  <div class="abs" id="s0title" style="left:0;right:0;top:438px;text-align:center;color:var(--ivory)">
+    <div style="font:400 140px/1 var(--serif);letter-spacing:.04em" id="s0name">guofeng-ui</div>
+    <div style="margin-top:34px;font:300 32px/1 var(--serif);letter-spacing:.42em;color:rgb(239 230 210 / .8)" id="s0sub">给 AI 编码助手的国风前端 skill</div>
+    <div style="margin-top:18px;font:400 16px/1 Georgia,serif;letter-spacing:.3em;color:rgb(239 230 210 / .5)" id="s0en">A CHINESE-AESTHETIC FRONTEND SKILL FOR AI CODING AGENTS</div>
+  </div>
+  <div class="seal-sq abs" id="s0seal" style="left:1468px;top:408px;width:82px;height:82px;font-size:32px">国风</div>
+</section>
+
+<!-- ============ ① S1: one sentence, one page ============ -->
+<section class="scene light" id="S1">
+  <div class="abs" id="s1prompt" style="left:0;right:0;top:420px;text-align:center">
+    <div style="font:400 24px/1 var(--serif);letter-spacing:.3em;color:#8a7f70">你对 AI 说</div>
+    <div id="s1text" style="margin-top:30px;font:400 58px/1.3 var(--kai);color:var(--ink-2)">「做一个茶馆官网，水墨，要有茶单和预约」</div>
+  </div>
+  <div class="frame" id="s1frame">
+    <div class="fill" id="s1base" style="background:url(tex/shop-base.jpg) 0 0/1152px auto"></div>
+    <div id="s1pieces"></div>
+    <div class="fill" id="s1full" style="background:url(tex/shop-full.jpg) 0 0/1152px auto;opacity:0"></div>
+  </div>
+  <h2 class="hl" id="s1hl">对 AI 说<b>一句话</b>，得到一整页国风网站</h2>
+  <div class="bot"><p class="sub" id="s1sub">Claude Code 等 AI 助手自动调用 · 选主题、定浓度、按规范交付</p><p class="en" id="s1en">One sentence to your AI agent — a whole Chinese-style page</p></div>
+</section>
+
+<!-- ============ ② S2: Claude underneath, Chinese on top ============ -->
+<section class="scene dark" id="S2">
+  <div class="abs" style="inset:0;perspective:2400px;perspective-origin:50% 50%">
+    <div class="abs" id="s2rig" style="left:384px;top:210px;width:1152px;height:720px;transform-style:preserve-3d">
+      <div class="abs" id="s2fuse" style="inset:0;border-radius:14px;overflow:hidden;box-shadow:0 60px 140px rgb(0 0 0 / .6)">
+        <svg width="1152" height="720" viewBox="0 0 1152 720">
+          <defs>
+            <filter id="s2f" x="-50%" y="-50%" width="200%" height="200%" filterUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency=".009" numOctaves="4" seed="21" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="120" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="8"/></filter>
+            <mask id="s2m" maskUnits="userSpaceOnUse" x="0" y="0" width="1152" height="720"><rect width="1152" height="720" fill="#000"/><circle id="s2mR" cx="990" cy="210" r="0" fill="#fff" filter="url(#s2f)"/></mask>
+            <mask id="s2r" maskUnits="userSpaceOnUse" x="0" y="0" width="1152" height="720"><rect width="1152" height="720" fill="#000"/><circle id="s2mO" cx="990" cy="210" r="0" fill="#fff" filter="url(#s2f)"/><circle id="s2mI" cx="990" cy="210" r="0" fill="#000" filter="url(#s2f)"/></mask>
+          </defs>
+          <image href="tex/shop-claude.jpg" width="1152" height="720"/>
+          <image href="tex/shop-ink.jpg" width="1152" height="720" mask="url(#s2m)"/>
+          <rect width="1152" height="720" fill="#2a231c" opacity=".3" mask="url(#s2r)"/>
+        </svg>
+      </div>
+      <div class="abs s2layer" id="s2L0" style="inset:0;border-radius:14px;overflow:hidden;opacity:0"><img class="fill" src="tex/shop-claude.jpg">
+        <div class="s2lab" style="right:calc(100% + 60px)">Claude 底座<small>tokens · type · components</small></div></div>
+      <div class="abs s2layer" id="s2L1" style="inset:0;border-radius:14px;opacity:0;background:rgb(243 236 221 / .5);box-shadow:inset 0 0 0 2px rgb(239 230 210 / .35)">
+        <div style="position:absolute;left:60px;bottom:60px;display:flex;gap:14px">
+          <i style="width:56px;height:56px;border-radius:10px;background:#1f1a16"></i><i style="width:56px;height:56px;border-radius:10px;background:#c23a2b"></i>
+          <i style="width:56px;height:56px;border-radius:10px;background:#46737d"></i><i style="width:56px;height:56px;border-radius:10px;background:#1e3f7a"></i>
+          <i style="width:56px;height:56px;border-radius:10px;background:#a63a2b"></i><i style="width:56px;height:56px;border-radius:10px;background:#963f28"></i></div>
+        <div style="position:absolute;right:70px;bottom:52px;font:400 64px/1 var(--brush);color:#1f1a16">宣 · 墨 · 朱</div>
+        <div class="s2lab" style="right:calc(100% + 60px)">主题变量<small>palette · type · paper</small></div></div>
+      <div class="abs s2layer" id="s2L2" style="inset:0;opacity:0"><img class="fill" src="tex/shop-atoms.png">
+        <div class="s2lab" style="right:calc(100% + 60px)">国风元素<small>seal · verse · mountains</small></div></div>
+    </div>
+  </div>
+  <style>.s2lab{position:absolute;top:300px;white-space:nowrap;text-align:right;font:400 54px/1.1 var(--serif);color:var(--ivory);opacity:0}
+         .s2lab small{display:block;margin-top:12px;font:400 18px/1 Georgia,serif;letter-spacing:.24em;text-transform:uppercase;opacity:.5}</style>
+  <h2 class="hl" id="s2hl">Claude 的克制 × 东方的<b>气韵</b></h2>
+  <div class="bot"><p class="sub" id="s2sub">同一套组件，只换一层变量</p><p class="en" id="s2en">Same components — one layer of tokens</p></div>
+</section>
+
+<!-- ============ ③ S3: six styles on a handscroll ============ -->
+<section class="scene dark" id="S3">
+  <div class="abs" id="s3cam" style="left:0;top:0;width:1920px;height:1080px;transform-origin:960px 570px">
+    <div class="abs" id="s3strip" style="left:384px;top:210px;height:720px"></div>
+  </div>
+  <h2 class="hl" id="s3hl"><b>一个属性</b>，六种风格</h2>
+  <div class="bot"><p class="sub" id="s3sub"></p><p class="en" id="s3en">One attribute — six styles</p></div>
+</section>
+
+<!-- ============ ③b S3B: levels + dark ============ -->
+<section class="scene dark" id="S3B">
+  <div class="frame" id="s3bframe">
+    <img src="tex/shop-dianmo.jpg" id="s3b0"><img src="tex/shop-tihua.jpg" id="s3b1"><img src="tex/shop-ink.jpg" id="s3b2"><img src="tex/shop-dark.jpg" id="s3b3">
+  </div>
+  <h2 class="hl" id="s3bhl">三档浓度 · 深浅双色</h2>
+  <div class="abs" id="s3blab" style="left:0;right:0;top:952px;text-align:center;height:60px"></div>
+  <div class="abs" id="s3bbig" style="left:0;right:0;top:380px;text-align:center;font:400 220px/1 var(--serif);color:var(--ivory);letter-spacing:.06em;opacity:0">6 × 3 × 2</div>
+  <div class="abs" id="s3bbig2" style="left:0;right:0;top:640px;text-align:center;font:300 30px/1 var(--serif);letter-spacing:.4em;color:rgb(239 230 210 / .75);opacity:0">六种风格 · 三档浓度 · 深浅双色</div>
+</section>
+
+<!-- ============ ④ S4: atoms close-ups + wall ============ -->
+<section class="scene dark" id="S4">
+  <div class="abs" id="s4shots" style="inset:0"></div>
+  <div class="abs" style="inset:0;perspective:2000px;perspective-origin:50% 50%"><div class="abs" id="s4wall" style="left:960px;top:540px;transform-style:preserve-3d;opacity:0"></div></div>
+  <div class="abs" id="s4top" style="left:0;right:0;top:0;height:320px;background:linear-gradient(rgb(15 12 10 / .94) 30%,transparent)"></div>
+  <h2 class="hl" id="s4hl">印章、竖排、装裱、手卷……</h2>
+  <p class="abs sub" id="s4sub" style="left:0;right:0;top:150px;text-align:center">四十多种国风元素，每个都写好了用法与禁忌</p>
+  <div class="abs" id="s4lab" style="left:90px;bottom:80px"></div>
+  <div class="abs" id="s4big" style="left:0;right:0;top:370px;text-align:center;opacity:0">
+    <div style="font:400 230px/1 var(--serif);color:var(--ivory)">40+</div>
+    <div style="margin-top:26px;font:300 32px/1 var(--serif);letter-spacing:.4em;color:rgb(239 230 210 / .8)">国风元素 · 开箱即用</div>
+    <div style="margin-top:16px;font:400 16px/1 Georgia,serif;letter-spacing:.3em;color:rgb(239 230 210 / .45)">40+ CHINESE ATOMS, WITH RULES AND TABOOS</div>
+  </div>
+</section>
+
+<!-- ============ ⑤ S5: motion as gestures (folding screen) ============ -->
+<section class="scene light" id="S5">
+  <div class="abs" style="inset:0;perspective:2200px;perspective-origin:50% 45%">
+    <div class="abs" id="s5rig" style="left:960px;top:560px;transform-style:preserve-3d"></div>
+  </div>
+  <h2 class="hl" id="s5hl">墨会晕开，印会落下，卷会展开</h2>
+  <div class="bot"><p class="sub" id="s5sub">每屏一个主角 · 不循环 · 照顾"减少动效"设置</p><p class="en" id="s5en">Motion as gestures from the desk</p></div>
+</section>
+
+<!-- ============ ⑥ S6: AI app screens ============ -->
+<section class="scene dark" id="S6">
+  <div class="abs" style="inset:0;perspective:2400px;perspective-origin:50% 48%">
+    <div class="abs" id="s6rig" style="left:960px;top:560px;transform-style:preserve-3d"></div>
+  </div>
+  <h2 class="hl" id="s6hl">思考、工具审批、流式输出</h2>
+  <div class="bot"><p class="sub" id="s6sub">完整的 Claude 应用组件，换上国风依旧安静</p><p class="en" id="s6en">The full Claude app kit — calm in every theme</p></div>
+</section>
+
+<!-- ============ ⑦ S7: restraint, annotated ============ -->
+<section class="scene dark" id="S7">
+  <div class="frame" id="s7frame" style="left:288px;top:168px;width:1344px;height:840px"><img src="tex/exhibit.jpg"></div>
+  <svg class="abs" id="s7ink" width="1920" height="1080" style="left:0;top:0;overflow:visible"></svg>
+  <h2 class="hl" id="s7hl" style="font-size:54px;top:48px">一屏一个主按钮，<b>一方印</b>，一种强调色</h2>
+  <div class="bot" style="bottom:20px"><p class="sub" id="s7sub" style="font-size:24px">不堆金红，不用龙凤 —— 规则写进 skill，AI 自动遵守</p></div>
+</section>
+
+<!-- ============ ⑧ S8: one attribute ============ -->
+<section class="scene dark" id="S8">
+  <h2 class="hl" id="s8hl"><b>一行属性</b>，换一种气韵</h2>
+  <div class="abs" id="s8code" style="left:0;right:0;top:168px;text-align:center">
+    <span style="display:inline-block;padding:20px 40px;border-radius:16px;background:rgb(239 230 210 / .06);box-shadow:0 0 0 1px rgb(239 230 210 / .12);font:400 48px/1.2 var(--mono);color:var(--ivory)"><span style="color:#8d8273">&lt;html </span><span>data-gf-theme=</span><span style="color:#e2795f" id="s8val"></span><span style="color:#8d8273">&gt;</span><span id="s8caret" style="display:inline-block;width:4px;height:48px;background:var(--ivory);vertical-align:-8px;margin-left:4px"></span></span>
+  </div>
+  <div class="frame" id="s8frame" style="left:480px;top:330px;width:960px;height:600px">
+    <img src="tex/shop-tihua.jpg" id="s8p0"><img src="tex/shop-qinghua.jpg" id="s8p1"><img src="tex/shop-festive.jpg" id="s8p2"><img src="tex/shop-dunhuang.jpg" id="s8p3">
+  </div>
+  <div class="bot" style="bottom:46px"><p class="sub" id="s8sub" style="font-size:24px">纯 HTML + CSS · React、Vue、Next.js、Tailwind 都能接</p></div>
+</section>
+
+<!-- ============ 结 S9: seal + star ============ -->
+<section class="scene dark" id="S9">
+  <svg class="abs" width="1920" height="1080" style="left:0;top:0" id="s9hills"></svg>
+  <div class="seal-sq abs" id="s9seal" style="left:910px;top:150px;width:100px;height:100px;font-size:40px">国风</div>
+  <div class="abs" style="left:0;right:0;top:300px;text-align:center">
+    <div id="s9name" style="font:400 124px/1 var(--serif);letter-spacing:.04em">guofeng-ui</div>
+    <div id="s9slogan" style="margin-top:30px;font:300 32px/1 var(--serif);letter-spacing:.4em;color:rgb(239 230 210 / .78)">Claude 的克制，东方的气韵</div>
+  </div>
+  <div class="abs" id="s9star" style="left:0;right:0;top:590px;text-align:center">
+    <svg width="96" height="96" viewBox="0 0 100 100" style="vertical-align:-22px;margin-right:18px;overflow:visible"><path id="s9starP" d="M50 6 L62 38 L96 39 L69 60 L79 94 L50 74 L21 94 L31 60 L4 39 L38 38 Z" fill="none" stroke="#e0a43c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pathLength="100"/><path id="s9starF" d="M50 6 L62 38 L96 39 L69 60 L79 94 L50 74 L21 94 L31 60 L4 39 L38 38 Z" fill="#e0a43c" opacity="0"/></svg>
+    <span id="s9cta" style="font:400 54px/1 var(--kai);color:var(--ivory)">喜欢的话，欢迎点个 <b style="font-weight:400;color:#e0a43c">Star</b> 支持</span>
+    <div id="s9cta2" style="margin-top:16px;font:400 16px/1 Georgia,serif;letter-spacing:.3em;color:rgb(239 230 210 / .5)">IF YOU LIKE IT, A STAR ON GITHUB MEANS A LOT</div>
+  </div>
+  <div class="abs" id="s9repo" style="left:0;right:0;top:810px;text-align:center">
+    <span style="display:inline-block;padding:16px 30px;border-radius:14px;background:rgb(239 230 210 / .07);box-shadow:0 0 0 1px rgb(239 230 210 / .14);font:400 26px/1.3 var(--mono);color:var(--ivory)">github.com/CodingFeng101/guofeng-ui</span>
+    <div style="margin-top:18px;font:400 20px/1 var(--mono);color:rgb(239 230 210 / .5)">git clone https://github.com/CodingFeng101/guofeng-ui.git</div>
+  </div>
+</section>
+
+<!-- overlays: transition fringes, doors, rods, seal cut, film grain -->
+<svg id="fx" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <filter id="fxb8" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="fxb22" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="fxdry" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9 .02" numOctaves="2" seed="5" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="10" xChannelSelector="R" yChannelSelector="G"/></filter>
+  </defs>
+  <g id="fxg"></g>
+</svg>
+<div id="ov">
+  <div class="door" id="doorL" style="left:0"></div><div class="door" id="doorR" style="left:960px"></div>
+  <div class="seal-sq abs" id="doorSeal" style="left:900px;top:480px;width:120px;height:120px;font-size:46px;display:none">启</div>
+  <div class="rod" id="rodA"></div><div class="rod" id="rodB"></div>
+  <div class="abs" id="cutSeal" style="left:0;top:0;width:1920px;height:1080px;display:none;place-items:center">
+    <div class="seal-sq" id="cutSq" style="width:360px;height:360px;font-size:150px">浓淡</div>
+  </div>
+</div>
+<svg id="grain" width="1920" height="1080">
+  <filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .45  0 0 0 0 .4  0 0 0 .06 0"/></filter>
+  <radialGradient id="vg" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".32"/></radialGradient>
+  <rect width="1920" height="1080" filter="url(#gr)"/><rect width="1920" height="1080" fill="url(#vg)"/>
+  <rect id="fade" width="1920" height="1080" fill="#000" opacity="0"/>
+</svg>
+
+<script src="film.js"></script>
+</body>
+</html>
